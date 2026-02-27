@@ -35,15 +35,15 @@ A full-stack **Invoice Management & Processing System** built using **Spring Boo
 ---
 
 ## 📁 Project Structure
-Invoice-Processing/
-├── Server/
-│ ├── src/main/java
-│ ├── src/main/resources
-│ ├── pom.xml
-│ └── mvnw / mvnw.cmd
-├── client/
-├── README.md
-└── LICENSE
+    Invoice-Processing/
+    ├── Server/
+    │ ├── src/main/java
+    │ ├── src/main/resources
+    │ ├── pom.xml
+    │ └── mvnw / mvnw.cmd
+    ├── client/
+    ├── README.md
+    └── LICENSE
 
 
 
@@ -111,7 +111,7 @@ UI with React
 
 👨‍💻 Author
 
-Kaustubh Mali
-Java Developer | Full Stack Developer
+    Kaustubh Mali
+    Java Developer | Full Stack Developer
 
 GitHub: https://github.com/kaus2bha
